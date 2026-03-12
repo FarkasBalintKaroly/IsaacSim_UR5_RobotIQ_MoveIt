@@ -100,16 +100,10 @@ source install/setup.bash
 
 ### Visualizing the robot in RViz
 
-Launch the UR5 model:
-
-```bash
-ros2 launch ur5e_2f85_description_pkg view_ur5e.launch.py
-```
-
 Launch the UR5 with Robotiq gripper:
 
 ```bash
-ros2 launch ur5e_2f85_description_pkg view_ur5e_2f85.launch.py
+ros2 launch ur5e_moveit_config demo.launch.py
 ```
 
 This will start:
